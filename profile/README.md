@@ -1,6 +1,6 @@
 # Engram Labs UK
 
-**The Standard for Verified Cognitive Engineering**
+**The Standard for Verified Cognitive Identities**
 
 We build calibrated AI identities - synthetic personas with psychological depth, consistent behaviour, and verifiable authenticity.
 
